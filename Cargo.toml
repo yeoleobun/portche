@@ -1,0 +1,13 @@
+[package]
+name = "portche"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "A Rust WebRTC and RTP media transport stack (RTP, RTCP, ICE, STUN, TURN, DTLS, SRTP)"
+readme = "README.md"
+repository = "https://github.com/yeoleobun/portche"
+license = "MIT OR Apache-2.0"
+keywords = ["rtp", "webrtc", "ice", "dtls", "realtime"]
+categories = ["network-programming", "multimedia"]
+
+[dependencies]
